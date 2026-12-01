@@ -1,0 +1,9 @@
+{
+  "schemas": {
+    "input compact": "e30c9b8ea56dc0da",
+    "output compact": "d2b94d1517ad80ea"
+  },
+  "patterns": {
+    "input": ["^[^\\x00]*$"]
+  }
+}
